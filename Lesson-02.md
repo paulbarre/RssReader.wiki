@@ -1,1 +1,20 @@
 # Javascript、jQueryの基礎を勉強
+
+## 1. 入門サイトを読み Javascript を勉強
+
+はてなさんがインターン用に作られた資料を参考して勉強。
+
+## 2. Playground を使い実際に作ってみる
+
+オンラインのPlaygroundが複数ありますので、ご自由に選んでください。
+
+最近の人気のPlaygroundの中ではCodePenとJSFiddleがあり、この二つを紹介いたします。
+
+### 2.1 JSFiddle
+
+[こちら](https://jsfiddle.net/)にアクセスし、HTML / CSS / Javascript　で開発ができます。
+
+jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの左メニューにあるExternal ResourcesにリソースのURLを入れてください。
+例として、jQuery　を追加するためにこちらのCDNで追加ができます。
+
+https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
