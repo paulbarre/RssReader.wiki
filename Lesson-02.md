@@ -18,6 +18,8 @@
 
 jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの左メニューにあるExternal ResourcesにリソースのURLを入れてください。
 
+![External resources into JSFiddle](https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/JSFiddle_external resources.png)
+
 例として、jQuery　を追加するためにこちらのCDNで追加ができます。
 https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
 
