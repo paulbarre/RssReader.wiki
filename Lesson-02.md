@@ -15,6 +15,7 @@
 [こちら](https://jsfiddle.net/)にアクセスし、HTML / CSS / Javascript　で開発ができます。
 
 jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの左メニューにあるExternal ResourcesにリソースのURLを入れてください。
-例として、jQuery　を追加するためにこちらのCDNで追加ができます。
 
+例として、jQuery　を追加するためにこちらのCDNで追加ができます。
 https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
+
