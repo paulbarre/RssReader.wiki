@@ -19,3 +19,8 @@ jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの�
 例として、jQuery　を追加するためにこちらのCDNで追加ができます。
 https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
 
+### 2.2 CodePen
+
+[こちら](http://codepen.io/pen/)から開発ができます。
+
+外部のライブラリーはSettings>Javascriptのメニューから、直接スクリプトのリンクを記入するか、Quick addよりjQueryを設定します。
