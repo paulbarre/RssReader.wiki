@@ -4,6 +4,8 @@
 
 はてなさんがインターン用に作られた資料を参考して勉強。
 
+[はてな教科書 JavaScript 編](https://github.com/hatena/Hatena-Textbook-JavaScript/blob/master/README.md)
+
 ## 2. Playground を使い実際に作ってみる
 
 オンラインのPlaygroundが複数ありますので、ご自由に選んでください。
