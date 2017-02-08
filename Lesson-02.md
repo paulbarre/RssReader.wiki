@@ -16,7 +16,7 @@
 
 [こちら](https://jsfiddle.net/)にアクセスし、HTML / CSS / Javascript　で開発ができます。
 
-jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの左メニューにあるExternal ResourcesにリソースのURLを入れてください。
+jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの左メニューにある`External Resources`にリソースのURLを入れてください。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/JSFiddle_external resources.png" width="200px">
 
@@ -27,6 +27,6 @@ https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
 
 [こちら](http://codepen.io/pen/)から開発ができます。
 
-外部のライブラリーはSettings>Javascriptのメニューから、直接スクリプトのリンクを記入するか、Quick addよりjQueryを設定します。
+外部のライブラリーは`Settings>Javascript`のメニューから、直接スクリプトのリンクを記入するか、`Quick add`より`jQuery`を設定します。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CodePen_external resources.png" width="500px">
