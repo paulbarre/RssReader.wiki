@@ -6,3 +6,5 @@ jQuery使ったウエブページのチュートリアル
 4. [ページのレイアウト](https://github.com/paulbarre/RssReader/wiki/Lesson-04)
 5. [RSSフィードの取得](https://github.com/paulbarre/RssReader/wiki/Lesson-05)
 6. [一覧の開発](https://github.com/paulbarre/RssReader/wiki/Lesson-06)
+7. [お気に入りの開発、保存と読み込み](https://github.com/paulbarre/RssReader/wiki/Lesson-07)
+8. [お気に入りの開発 2、HTMLとダウンロード](https://github.com/paulbarre/RssReader/wiki/Lesson-08)

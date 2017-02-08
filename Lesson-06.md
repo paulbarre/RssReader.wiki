@@ -126,7 +126,7 @@ items.each(function(n) {
         '<article>' +
         '<h3>' + title + '</h3>' +
         '<p>' + description + '</p>' +
-        '<a href="' + link + '">See</a>' +
+        '<a href="' + link + ' target="_blank"">See</a>' +
         '<button>登録</button>' +
         '</article>';
 });
