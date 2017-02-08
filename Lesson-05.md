@@ -144,4 +144,4 @@ function downloadFeed(url) {
 
 ブラウザーでページを更新し、ダウンロードの成功を確認します。
 
-<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/Donwload with YQL.png" width="500px">
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/Download with YQL.png" width="500px">
