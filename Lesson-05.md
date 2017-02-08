@@ -72,7 +72,7 @@ function downloadFeed(url) {
         dataType: 'xml',
 
         success: function() {
-            console.log('-- ダウンロードを成功しました。')
+            console.log('-- ダウンロードを成功しました。');
         },
 
         error: function() {
@@ -132,7 +132,7 @@ function downloadFeed(url) {
         dataType: 'xml',
 
         success: function() {
-            console.log('-- ダウンロードを成功しました。')
+            console.log('-- ダウンロードを成功しました。');
         },
 
         error: function() {

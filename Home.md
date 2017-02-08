@@ -5,3 +5,4 @@ jQuery使ったウエブページのチュートリアル
 3. [目的の紹介](https://github.com/paulbarre/RssReader/wiki/Lesson-03)
 4. [ページのレイアウト](https://github.com/paulbarre/RssReader/wiki/Lesson-04)
 5. [RSSフィードの取得](https://github.com/paulbarre/RssReader/wiki/Lesson-05)
+6. [一覧の開発](https://github.com/paulbarre/RssReader/wiki/Lesson-06)
