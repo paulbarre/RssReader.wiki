@@ -22,7 +22,7 @@ $(document).ready(function () {
 });
 ```
 
-同じのフォルダーで`feed.js`を追加します。このファイルではフィード用の関数を開発します。
+同じのフォルダーで`api.js`を追加します。このファイルではフィード用の関数を開発します。
 
 フィードをダウンロードするための関数を追加します。
 
@@ -39,7 +39,7 @@ function downloadFeed(url) {
     ...
     
     <script src="js/main.js"></script>
-    <script src="js/feed.js"></script>
+    <script src="js/api.js"></script>
 </head>
 ```
 
@@ -57,7 +57,7 @@ $(document).ready(function () {
 });
 ```
 
-フィードをダウンロードするため、Ajaxのリクエストを使います。`feed.js`の`downloadFeed`関数にjQueryの`ajax`メソッドを準備します。
+フィードをダウンロードするため、Ajaxのリクエストを使います。`api.js`の`downloadFeed`関数にjQueryの`ajax`メソッドを準備します。
 
 ```javascript
 function downloadFeed(url) {
@@ -128,7 +128,7 @@ function getYqlRssUrl(url) {
 }
 ```
 
-`feed.js`の`downloadFeed`メソッドに変更します：
+`api.js`の`downloadFeed`メソッドに変更します：
 
 ```javascript
 function downloadFeed(url) {
