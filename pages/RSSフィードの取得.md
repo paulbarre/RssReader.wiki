@@ -1,6 +1,4 @@
-# RSSフィードの取得
-
-## jQueryを設定する
+# jQueryを設定する
 
 `head` のところにCDNからjQueryを取得します。
 
@@ -12,7 +10,7 @@
 </head>
 ```
 
-## スクリプトの準備
+# スクリプトの準備
 
 `js`のフォルダーの下に、`main.js`ファイルを作成します。
 
@@ -45,7 +43,7 @@ function downloadFeed(url) {
 </head>
 ```
 
-## フィード取得
+# フィード取得
 
 まだフィードの気に入りを開発していませんので、ダミーとしてはてなフィードを使います。
 
@@ -59,7 +57,7 @@ $(document).ready(function () {
 });
 ```
 
-フィードをダウンロードするため、`ajax`のリクエストを使います。`feed.js`の`downloadFeed`関数に`ajax`のリクエストを準備します。
+フィードをダウンロードするため、Ajaxのリクエストを使います。`feed.js`の`downloadFeed`関数にjQueryの`ajax`メソッドを準備します。
 
 ```javascript
 function downloadFeed(url) {
@@ -90,10 +88,12 @@ function downloadFeed(url) {
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS error.png" width="500px">
 
+```
 TODO: エラーの説明
 http://dev.classmethod.jp/cloud/cors-cross-origin-resource-sharing-cross-domain/
+```
 
-## フィード取得（2）
+# フィード取得（2）
 
 このチュートリアルではフロントエンドしか集中していますので、自分のサーバの開発ではなく、無料のサービスを利用します。
 
@@ -110,10 +110,23 @@ YQLのリンクはこの形で書きます：
 フィードの全体のページが欲しいですから、YQLのリクエストはこちらにします：
 
 ```sql
-SELECT * FROM rss WHERE url="欲しいURL"
+SELECT * FROM feednormalizer WHERE url="欲しいURL"
 ```
 
 上記のリクエストには空白があり、Javascriptの`encodeURIComponent`メソッドを使います。このメソッドでは、文章をURL用の形に変換し、ブラウザーが間違いしないように。
+
+YQLを使うスクリプトは別のファイルで開発しましょう。`js`フォルダーの中で`yqlApi.js`ファイルを追加しましょう。あと、`index.html`の`head`にも追加します。
+
+ダウンロードしたいURLをYQLフォーマットに変換する関数を新しいファイルに入れます。
+
+```javascript
+function getYqlRssUrl(url) {
+    var yql_url = 'https://query.yahooapis.com/v1/public/yql?q='
+        + encodeURIComponent('select * from feednormalizer where url="' + url + '"')
+        + '&format=xml';
+    return yql_url;
+}
+```
 
 `feed.js`の`downloadFeed`メソッドに変更します：
 
@@ -123,7 +136,7 @@ function downloadFeed(url) {
     console.log('-- ダウンロード: ' + url);
 
     var yql_url = 'https://query.yahooapis.com/v1/public/yql?q='
-        + encodeURIComponent('select title, description, link from rss where url="' + url + '"')
+        + encodeURIComponent('select * from feednormalizer where url="' + url + '"')
         + '&format=xml';
 
     $.ajax({
