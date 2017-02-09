@@ -69,7 +69,7 @@ function downloadFeed(url) {
         type: 'GET',
         dataType: 'xml',
 
-        success: function() {
+        success: function(xmlData) {
             console.log('-- ダウンロードを成功しました。');
         },
 
@@ -135,16 +135,12 @@ function downloadFeed(url) {
 
     console.log('-- ダウンロード: ' + url);
 
-    var yql_url = 'https://query.yahooapis.com/v1/public/yql?q='
-        + encodeURIComponent('select * from feednormalizer where url="' + url + '"')
-        + '&format=xml';
-
     $.ajax({
-        url: yql_url,
+        url: getYqlRssUrl(url),
         type: 'GET',
         dataType: 'xml',
 
-        success: function() {
+        success: function(xmlData) {
             console.log('-- ダウンロードを成功しました。');
         },
 
