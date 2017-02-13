@@ -20,8 +20,7 @@ jQuery使ったウエブページのチュートリアル
 
 [ブックマークの開発](https://github.com/paulbarre/RssReader/wiki/ブックマークの開発)
 
-[フィルターの開発]()
-- 言葉の検索
+[フィルターの開発](https://github.com/paulbarre/RssReader/wiki/フィルターの開発)
 
 # 第２章
 
