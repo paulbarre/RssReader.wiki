@@ -2,6 +2,8 @@ jQuery使ったウエブページのチュートリアル
 
 # 準備
 
+プロジェクトを始める前の準備や勉強です。
+
 [開発環境準備](https://github.com/paulbarre/RssReader/wiki/開発環境準備)
 
 [Javascript、jQueryの基礎を勉強](https://github.com/paulbarre/RssReader/wiki/Javascript、jQueryの基礎を勉強)
@@ -9,6 +11,8 @@ jQuery使ったウエブページのチュートリアル
 [プロジェクトの紹介](https://github.com/paulbarre/RssReader/wiki/プロジェクトの紹介)
 
 # 第１章
+
+RSSリーダーのエンジンの開発です。
 
 [ページのレイアウト](https://github.com/paulbarre/RssReader/wiki/ページのレイアウト)
 
@@ -24,10 +28,15 @@ jQuery使ったウエブページのチュートリアル
 
 # 第２章
 
-[ページのCSS]()
-- スライドメニュー
-- ヘッダー
-- 本文
+一旦エンジンと離れ、見た目をカッコよくにします。
+
+[ページのアイコン]()
+
+[スライドメニューの開発]()
+
+[固定場所]()
+
+[本文]()
 
 # 第３章
 
