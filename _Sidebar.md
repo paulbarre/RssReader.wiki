@@ -24,7 +24,7 @@
 
 [ページのアイコン](https://github.com/paulbarre/RssReader/wiki/ページのアイコン)
 
-[スライドメニューの開発]()
+[スライドメニューの開発](https://github.com/paulbarre/RssReader/wiki/スライドメニューの開発)
 
 [固定場所]()
 
