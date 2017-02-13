@@ -22,7 +22,7 @@
 
 # 第２章
 
-[ページのアイコン]()
+[ページのアイコン](https://github.com/paulbarre/RssReader/wiki/ページのアイコン)
 
 [スライドメニューの開発]()
 
