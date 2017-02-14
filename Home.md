@@ -36,4 +36,6 @@ RSSリーダーのエンジンの開発です。
 
 [固定レイアウトの開発](https://github.com/paulbarre/RssReader/wiki/固定レイアウトの開発)
 
-[全体のスタイル]()
+[全体のスタイル](https://github.com/paulbarre/RssReader/wiki/全体のスタイル)
+
+[読み込み中](https://github.com/paulbarre/RssReader/wiki/読み込み中)
