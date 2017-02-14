@@ -18,6 +18,8 @@ RSSリーダーのエンジンの開発です。
 
 [RSSフィードの取得](https://github.com/paulbarre/RssReader/wiki/RSSフィードの取得)
 
+[ストレージ](https://github.com/paulbarre/RssReader/wiki/ストレージ)
+
 [一覧の開発](https://github.com/paulbarre/RssReader/wiki/一覧の開発)
 
 [お気に入りの開発](https://github.com/paulbarre/RssReader/wiki/お気に入りの開発)

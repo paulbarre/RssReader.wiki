@@ -88,10 +88,7 @@ function downloadFeed(url) {
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS error.png" width="500px">
 
-```
-TODO: エラーの説明
-http://dev.classmethod.jp/cloud/cors-cross-origin-resource-sharing-cross-domain/
-```
+なぜこのエラーが発生するか、[こちら](http://dev.classmethod.jp/cloud/cors-cross-origin-resource-sharing-cross-domain/)のページが説明します。
 
 # フィード取得（2）
 
