@@ -2,7 +2,11 @@
 
 はてなさんがインターン用に作られた資料を参考して勉強。
 
-[はてな教科書 JavaScript 編](https://github.com/hatena/Hatena-Textbook-JavaScript/blob/master/README.md)
+[はてな教科書 JavaScript 編](https://hatena.github.io/Hatena-Textbook-JavaScript/)
+
+（jQueryまででいいです。）
+
+[W3Schools](http://www.w3schools.com/js/default.asp)をおすすめします。日本語はGoogle翻訳ですので、分かりにくいと思います。ただし、英語は問題でなければとてもいいです。
 
 # Playground を使い実際に作ってみる
 
