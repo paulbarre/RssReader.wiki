@@ -92,7 +92,7 @@ function download(url) {
 
 発生するエラーを下の画像でまとめます。
 
-<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS.png" width="500px">
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS.png" width="600px">
 
 ブラウザーに見えるページのオリジンはローカルのRssReaderフォルダーです。ただし、ajaxリクエストのリンク先ははてなさんのウエブサイトになっております。
 
@@ -108,7 +108,7 @@ function download(url) {
 
 YahooさんのRSS取得のサービスを使います。
 
-<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL.png" width="500px">
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL.png" width="600px">
 
 1. AjaxのリクエストをYahooさんのサービスに送信します
 1. YahooさんがRSSフィードをダウンロードします
