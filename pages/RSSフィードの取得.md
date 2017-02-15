@@ -88,17 +88,35 @@ function download(url) {
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS error.png" width="500px">
 
-なぜこのエラーが発生するか、[こちら](http://dev.classmethod.jp/cloud/cors-cross-origin-resource-sharing-cross-domain/)のページが説明します。
+# CORS（Cross-Origin Resource Sharing）
 
-# フィード取得（2）
+発生するエラーを下の画像でまとめます。
 
-このチュートリアルではフロントエンドしか集中していますので、自分のサーバの開発ではなく、無料のサービスを利用します。
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS.png" width="500px">
 
-YahooさんのRSS取得のサービス、YQL（Yahoo Query Language）を使って、フィードの取得ができます。
+ブラウザーに見えるページのオリジンはローカルのRssReaderフォルダーです。ただし、ajaxリクエストのリンク先ははてなさんのウエブサイトになっております。
 
-実際に、ajaxのリクエストはYahooのサーバURLにアクセスし、リクエストのGETパラメータで欲しいフィードURLを伝えます。
+ブラウザーがAjaxのリンク先とページのオリジンを確認します。リンク先のサーバではオリジンの許可があれば、Ajaxリクエストを通常に実行します。許可がなければCORSエラーを出し、Ajaxリクエストを断ります。
 
-このGETパラメータの中でYQLを使います。YQLはデータベースのSQL（Structured Query Language）をベースにしています。今回はSQLの説明をしませんので、シンプルに使いましょう。
+もちろん、はてなさんのサーバにこちらのローカルを存在していないので、こちらからのリクエストを許可していません。
+
+対応は一つがあり、直接オリジンからはてなさんのページをダウンロードする方法です。オリジンがダウンロードしたら、こちらのブラウザーに転送してもらえます。そのため、ローカルサーバの開発が必要になります。
+
+このチュートリアルの目的にはサーバ開発ではありませんので、代わりに無料のサービスを利用します。
+
+# Yahooさんのサービス
+
+YahooさんのRSS取得のサービスを使います。
+
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL.png" width="500px">
+
+1. AjaxのリクエストをYahooさんのサービスに送信します
+1. YahooさんがRSSフィードをダウンロードします
+1. Yahooさんがこちらにフィードを転送します
+
+Yahooさんに欲しいフィードを伝えるため、YQL（Yahoo Query Language）を使います。
+
+YQLはデータベースのSQL（Structured Query Language）をベースにしています。今回はSQLの説明をしませんので、シンプルに使いましょう。
 
 YQLのリンクはこの形で書きます：
 
@@ -110,11 +128,9 @@ YQLのリンクはこの形で書きます：
 SELECT * FROM feednormalizer WHERE url="欲しいURL"
 ```
 
-上記のリクエストには空白があり、Javascriptの`encodeURIComponent`メソッドを使います。このメソッドでは、文章をURL用の形に変換し、ブラウザーが間違いしないように。
+上記のリクエストには空白があり、Javascriptの`encodeURIComponent`メソッドを使います。このメソッドでは、文章をURL用の形に変換します。
 
-YQLを使うスクリプトは別のファイルで開発しましょう。`js`フォルダーの中で`yqlApi.js`ファイルを追加しましょう。あと、`index.html`の`head`にも追加します。
-
-ダウンロードしたいURLをYQLフォーマットに変換する関数を新しいファイルに入れます。
+`api.js`ファイルに`getYqlRssUrl`メソッドを開発します。
 
 ```javascript
 function getYqlRssUrl(url) {
