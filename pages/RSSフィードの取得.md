@@ -108,7 +108,7 @@ function download(url) {
 
 YahooさんのRSS取得のサービスを使います。
 
-<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL.png" width="600px">
+<img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL_system.png" width="600px">
 
 1. AjaxのリクエストをYahooさんのサービスに送信します
 1. YahooさんがRSSフィードをダウンロードします
