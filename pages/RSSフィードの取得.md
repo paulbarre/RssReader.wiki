@@ -27,7 +27,7 @@ $(document).ready(function () {
 フィードをダウンロードするための関数を追加します。
 
 ```javascript
-function downloadFeed(url) {
+function download(url) {
     // ...
 }
 ```
@@ -53,14 +53,14 @@ function downloadFeed(url) {
 $(document).ready(function () {
     var feed_url = 'http://feeds.feedburner.com/hatena/b/hotentry';
     
-    downloadFeed(feed_url);
+    download(feed_url);
 });
 ```
 
-フィードをダウンロードするため、Ajaxのリクエストを使います。`api.js`の`downloadFeed`関数にjQueryの`ajax`メソッドを準備します。
+フィードをダウンロードするため、Ajaxのリクエストを使います。`api.js`の`download`関数にjQueryの`ajax`メソッドを準備します。
 
 ```javascript
-function downloadFeed(url) {
+function download(url) {
 
     console.log('-- ダウンロード: ' + url);
 
@@ -125,10 +125,10 @@ function getYqlRssUrl(url) {
 }
 ```
 
-`api.js`の`downloadFeed`メソッドに変更します：
+`api.js`の`download`メソッドに変更します：
 
 ```javascript
-function downloadFeed(url) {
+function download(url) {
 
     console.log('-- ダウンロード: ' + url);
 
