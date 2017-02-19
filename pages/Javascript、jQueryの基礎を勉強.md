@@ -1,18 +1,18 @@
-# 入門サイトを読み Javascript を勉強
+# JavaScript の学習について
 
-はてなさんがインターン用に作られた資料を参考して勉強。
+株式会社はてながインターン用に提供している資料を参考にJavaScriptについての基本を学習してください。
 
 [はてな教科書 JavaScript 編](https://hatena.github.io/Hatena-Textbook-JavaScript/)
 
-（jQueryまででいいです。）
+（jQueryの箇所まで読んでください）
 
-[W3Schools](http://www.w3schools.com/js/default.asp)をおすすめします。日本語はGoogle翻訳ですので、分かりにくいと思います。ただし、英語は問題でなければとてもいいです。
+その他には[W3Schools](http://www.w3schools.com/js/default.asp)もよい資料ですが、日本語はGoogle翻訳のため、英語版をおすすめします。
 
 # Playground を使い実際に作ってみる
 
 オンラインのPlaygroundが複数ありますので、ご自由に選んでください。
 
-最近の人気のPlaygroundの中ではCodePenとJSFiddleがあり、この二つを紹介いたします。
+最近の人気のPlaygroundの中ではCodePenとJSFiddleがあり、この二つを紹介します。
 
 ## JSFiddle
 
@@ -22,7 +22,7 @@ jQuery 又は他の外部ライブラリーを利用するため、JSFiddleの�
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/JSFiddle_external resources.png" width="200px">
 
-例として、jQuery　を追加するためにこちらのCDNで追加ができます。
+例として下記を追加することでjQueryを利用できます。
 https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js
 
 ## CodePen
