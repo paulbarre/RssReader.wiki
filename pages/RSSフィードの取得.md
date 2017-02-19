@@ -12,11 +12,11 @@
 
 # スクリプトの準備
 
-`js`のフォルダーの中で、`main.js`ファイルを作成します。
+`js`のフォルダー配下に、`main.js`ファイルを作成します。
 
-このスクリプトではページを読み込む時のソースコードを開発します。
+このスクリプトではページを読み込む際の処理を実装します。
 
-ページのDOMが準備した次第にスクリプトを実行するため下記の関数を書きます。
+ページのロードが完了したタイミングでスクリプトを実行するために下記の関数を記述します。
 
 ```javascript
 $(document).ready(function () {
@@ -24,9 +24,9 @@ $(document).ready(function () {
 });
 ```
 
-同フォルダーで`api.js`ファイルを作成します。このファイルではフィード用の関数を開発します。
+同フォルダーで`api.js`ファイルを作成します。このファイルにはフィード用の関数を実装します。
 
-フィードをダウンロードするための関数を追加します。
+フィードをダウンロードするための関数を追加してください。
 
 ```javascript
 function download(url) {
@@ -34,7 +34,7 @@ function download(url) {
 }
 ```
 
-プロジェクトにスクリプトを追加しましたので、`index.html`に追加します。
+`index.html`に実装したJavaScriptのファイルを読み込ませます。
 
 ```html
 <head>
@@ -47,9 +47,9 @@ function download(url) {
 
 # フィード取得
 
-まだフィードの気に入りを開発していませんので、ダミーとしてはてなフィードを使います。
+まだフィードのお気に入り機能を開発していないので、一旦ダミーとしてはてなが提供しているRSSフィードを設定します。
 
-`main.js`でフィードダウンロードをする関数を呼びます。
+`main.js`でフィードをダウンロードするための関数を呼び出します。
 
 ```javascript
 $(document).ready(function () {
@@ -59,7 +59,7 @@ $(document).ready(function () {
 });
 ```
 
-フィードをダウンロードするため、Ajaxのリクエストを使います。`api.js`の`download`関数にjQueryの`ajax`メソッドを準備します。
+フィードをダウンロードするため、Ajaxのリクエストを使います。`api.js`の`download`関数でjQueryの`ajax`メソッドを呼び出します。
 
 ```javascript
 function download(url) {
@@ -82,57 +82,53 @@ function download(url) {
 }
 ```
 
-動作を確認するため、`console.log`を使って、成功したか失敗したか、すぐにわかりますね。
+動作を確認するため、`console.log`を使って、結果を確認してください。
 
-バウザーのデバッグツールを開いてるままで、ページをリフレッシュしますと、、、
-
-下記の画像の通りにエラーが発生するはずです。
+ブラウザのデバッグツールを開いたままで、ページをリフレッシュすると下記の画像のようにエラーが発生するはずです。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS error.png" width="500px">
 
 # CORS（Cross-Origin Resource Sharing）
 
-発生するエラーを下の画像でまとめます。
+発生するエラーは下記のようなものになるはずです。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/CORS.png" width="600px">
 
-ブラウザーに見えるページのオリジンはローカルのRssReaderフォルダーです。ただし、ajaxリクエストのリンク先ははてなさんのウエブサイトになっております。
+ブラウザーのページのオリジンはローカルのRssReaderフォルダーですが、ajaxリクエストのリンク先は株式会社はてなのウェブサイトになっています。
 
-ブラウザーがAjaxのリンク先とページのオリジンを確認します。リンク先のサーバではオリジンの許可があれば、Ajaxリクエストを通常に実行します。許可がなければCORSエラーを出し、Ajaxリクエストを断ります。
+ブラウザーがAjaxのリンク先とページのオリジンを確認し、リンク先のサーバでオリジンの許可があれば、Ajaxリクエストを通常に実行します。許可がなければCORSエラーを出し、Ajaxリクエストを拒否します。
 
-もちろん、はてなさんのサーバにこちらのローカルを存在していないので、こちらからのリクエストを許可していません。
+この問題に対応する方法の一つとして、直接オリジンからページをダウンロードする方法です。オリジンからダウンロードを行い、ブラウザーに転送できますが、そのためにはサーバの構築が必要になります。
 
-対応は一つがあり、直接オリジンからはてなさんのページをダウンロードする方法です。オリジンがダウンロードしたら、こちらのブラウザーに転送してもらえます。そのため、ローカルサーバの開発が必要になります。
+今回のチュートリアルではサーバの構築は行わないので、代わりに無料のサービスを利用します。
 
-このチュートリアルの目的にはサーバ開発ではありませんので、代わりに無料のサービスを利用します。
+# Yahooのサービス
 
-# Yahooさんのサービス
-
-YahooさんのRSS取得のサービスを使います。
+Yahooが提供しているRSS取得のためのサービスを使います。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/YQL_system.png" width="600px">
 
-1. AjaxのリクエストをYahooさんのサービスに送信します
-1. YahooさんがRSSフィードをダウンロードします
-1. Yahooさんがこちらにフィードを転送します
+1. AjaxのリクエストをYahooのサービスに送信します
+1. サービスがRSSフィードをダウンロードします
+1. ダウンロードしたRSSフィードをレスポンスとして返します
 
-Yahooさんに欲しいフィードを伝えるため、YQL（Yahoo Query Language）を使います。
+必要なフィードを取得するために、YQL（Yahoo Query Language）を使います。
 
-YQLはデータベースのSQL（Structured Query Language）をベースにしています。今回はSQLの説明をしませんので、シンプルに使いましょう。
+YQLはデータベースのSQL（Structured Query Language）をベースにしています。
 
-YQLのリンクはこの形で書きます：
+YQLのリンクはこの形式で書いてください：
 
 `https://query.yahooapis.com/v1/public/yql?q= + [YQL（SQLベース）リクエスト] + &format=[json又はxml、ダウンロードの結果のフォーマットです]`
 
-フィードの全体のページが欲しいですから、YQLのリクエストはこちらにします：
+フィードの全体のページが必要なので、下記のようにYQLを記述してください。
 
 ```sql
 SELECT * FROM feednormalizer WHERE url="欲しいURL"
 ```
 
-上記のリクエストには空白があり、Javascriptの`encodeURIComponent`メソッドを使います。このメソッドでは、文章をURL用の形に変換します。
+上記のリクエストには空白があるため、JavaScriptの`encodeURIComponent`メソッドを使ってエンコードしてください。このメソッドは文字列をURL用の形式に変換してくれます。
 
-`api.js`ファイルに`getYqlRssUrl`メソッドを開発します。
+`api.js`ファイルに`getYqlRssUrl`メソッドを追加します。
 
 ```javascript
 function getYqlRssUrl(url) {
@@ -143,7 +139,7 @@ function getYqlRssUrl(url) {
 }
 ```
 
-`api.js`の`download`メソッドに変更します：
+`api.js`の`download`メソッドを変更します：
 
 ```javascript
 function download(url) {
@@ -166,6 +162,6 @@ function download(url) {
 }
 ```
 
-ブラウザーでページを更新し、ダウンロードの成功を確認します。
+ブラウザーでページを更新し、ダウンロードの結果を確認します。
 
 <img src="https://raw.githubusercontent.com/wiki/paulbarre/RssReader/images/Download with YQL.png" width="500px">
