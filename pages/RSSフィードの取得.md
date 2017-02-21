@@ -120,7 +120,7 @@ YQLのリンクはこの形式で書いてください：
 
 `https://query.yahooapis.com/v1/public/yql?q= + [YQL（SQLベース）リクエスト] + &format=[json又はxml、ダウンロードの結果のフォーマットです]`
 
-フィードの全体のページが必要なので、下記のようにYQLを記述してください。
+フィード全体のページが必要なので、下記のようにYQLを記述してください。
 
 ```sql
 SELECT * FROM feednormalizer WHERE url="欲しいURL"
